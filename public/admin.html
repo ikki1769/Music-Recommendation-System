@@ -1,0 +1,60 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>Music Final — Admin</title>
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+  <nav class="nav">
+    <a href="/">Home</a>
+    <a href="/tracks">Tracks</a>
+    <a href="/playlists">Playlists</a>
+    <a class="active" href="/admin">Admin</a>
+    <a href="/login">Login</a>
+  </nav>
+
+  <main class="container">
+    <h1>Admin Panel</h1>
+    <p class="small">Only <b>admin</b> can create/update/delete artists, albums, tracks.</p>
+
+    <p id="who" class="msg"></p>
+    <p id="adminMsg" class="msg"></p>
+
+    <section class="card">
+      <h2>Create Artist</h2>
+      <div class="row">
+        <input id="artistName" placeholder="name" />
+        <input id="artistCountry" placeholder="country" />
+        <button id="btnArtist">Create</button>
+      </div>
+      <div id="artists"></div>
+    </section>
+
+    <section class="card">
+      <h2>Create Album</h2>
+      <div class="row">
+        <input id="albumTitle" placeholder="title" />
+        <input id="albumYear" placeholder="releaseYear" />
+        <input id="albumArtistId" placeholder="artistId" />
+        <button id="btnAlbum">Create</button>
+      </div>
+      <div id="albums"></div>
+    </section>
+
+    <section class="card">
+      <h2>Create Track</h2>
+      <div class="row">
+        <input id="trackTitle" placeholder="title" />
+        <input id="trackDuration" placeholder="duration (e.g. 3:20)" />
+        <input id="trackGenres" placeholder="genres comma-separated" />
+        <input id="trackAlbumId" placeholder="albumId" />
+        <button id="btnTrack">Create</button>
+      </div>
+      <div id="tracks"></div>
+    </section>
+  </main>
+
+  <script type="module" src="/js/admin.js"></script>
+</body>
+</html>

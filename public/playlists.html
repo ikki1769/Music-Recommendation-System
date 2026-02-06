@@ -1,0 +1,45 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>Music Final — Playlists</title>
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+  <nav class="nav">
+    <a href="/">Home</a>
+    <a href="/tracks">Tracks</a>
+    <a class="active" href="/playlists">Playlists</a>
+    <a href="/admin">Admin</a>
+    <a href="/login">Login</a>
+  </nav>
+
+  <main class="container">
+    <h1>Playlists (user)</h1>
+
+    <section class="card">
+      <h2>Create playlist</h2>
+      <div class="row">
+        <input id="name" placeholder="playlist name" />
+        <button id="btnCreate">Create</button>
+      </div>
+      <p id="msg" class="msg"></p>
+    </section>
+
+    <section class="card">
+      <h2>Add / Remove track</h2>
+      <p class="small">Selected trackId (from Tracks page): <code id="selected"></code></p>
+      <div class="row">
+        <input id="playlistId" placeholder="playlistId" />
+        <input id="trackId" placeholder="trackId (or leave empty to use selected)" />
+        <button id="btnAdd">Add</button>
+        <button id="btnRemove">Remove</button>
+      </div>
+    </section>
+
+    <div id="list"></div>
+  </main>
+
+  <script type="module" src="/js/playlists.js"></script>
+</body>
+</html>

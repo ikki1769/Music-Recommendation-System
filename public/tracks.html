@@ -1,0 +1,45 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>Music Final — Tracks</title>
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+  <nav class="nav">
+    <a href="/">Home</a>
+    <a class="active" href="/tracks">Tracks</a>
+    <a href="/playlists">Playlists</a>
+    <a href="/admin">Admin</a>
+    <a href="/login">Login</a>
+  </nav>
+
+  <main class="container">
+    <h1>Tracks</h1>
+
+    <section class="card">
+      <div class="row">
+        <input id="q" placeholder="Search title..." />
+        <input id="genre" placeholder="Genre (optional)..." />
+        <button id="btnLoad">Load</button>
+      </div>
+      <p class="small">Tip: click “Select” to store trackId for playlist add.</p>
+    </section>
+
+    <section class="card">
+      <h2>Add Review (user)</h2>
+      <div class="row">
+        <input id="reviewTrackId" placeholder="trackId" />
+        <input id="rating" placeholder="rating 1..5" />
+        <input id="comment" placeholder="comment" />
+        <button id="btnReview">Submit Review</button>
+      </div>
+      <p id="msg" class="msg"></p>
+    </section>
+
+    <div id="list"></div>
+  </main>
+
+  <script type="module" src="/js/tracks.js"></script>
+</body>
+</html>

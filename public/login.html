@@ -1,0 +1,49 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>Music Final — Login</title>
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+  <nav class="nav">
+    <a href="/">Home</a>
+    <a href="/tracks">Tracks</a>
+    <a href="/playlists">Playlists</a>
+    <a href="/admin">Admin</a>
+    <a class="active" href="/login">Login</a>
+  </nav>
+
+  <main class="container">
+    <h1>Login / Register</h1>
+    <p class="small">First registered user becomes <b>admin</b>.</p>
+
+    <div class="grid2">
+      <section class="card">
+        <h2>Register</h2>
+        <input id="r_username" placeholder="username" />
+        <input id="r_email" placeholder="email" />
+        <input id="r_pass" type="password" placeholder="password" />
+        <button id="btnRegister">Register</button>
+        <p id="regMsg" class="msg"></p>
+      </section>
+
+      <section class="card">
+        <h2>Login</h2>
+        <input id="l_email" placeholder="email" />
+        <input id="l_pass" type="password" placeholder="password" />
+        <button id="btnLogin">Login</button>
+        <p id="logMsg" class="msg"></p>
+      </section>
+    </div>
+
+    <section class="card">
+      <h2>Session</h2>
+      <p id="sessionInfo" class="small"></p>
+      <button id="btnLogout">Logout</button>
+    </section>
+  </main>
+
+  <script type="module" src="/js/login.js"></script>
+</body>
+</html>
